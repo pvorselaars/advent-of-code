@@ -1,7 +1,7 @@
 #ifndef TESTER_H
 #define TESTER_H
 
-#include <stdio.h>
+#include <stdbool.h>
 #include <time.h>
 
 static unsigned int tests = 0;
